@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TWINE – kabina na fyzické dvojníky | Soukromá ukázka v Praze</title>
+  <meta name="description" content="Kabina TWINE vytvoří vašeho fyzického dvojníka, který vás na jeden úkol zastoupí až na 24 hodin. Požádejte o soukromou ukázku v Praze. Fiktivní koncept pro semestrální práci.">
+  <meta name="theme-color" content="#16161a">
+  <link rel="icon" type="image/png" href="assets/TWINE_symbol.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#uvod" aria-label="TWINE – zpět na úvod">
+        <img src="assets/TWINE_symbol.png" alt="" width="342" height="218">
+      </a>
+      <nav aria-label="Hlavní navigace">
+        <ul class="nav-links">
+          <li><a href="#produkt">Produkt</a></li>
+          <li><a href="#faq">Otázky</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-small" href="#rezervace">Požádat o soukromou ukázku</a>
+    </div>
+  </header>
+
+  <main id="obsah">
+    <!-- Úvod -->
+    <section id="uvod" class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <img class="hero-logo"
+               src="assets/TWINE_logo_web.png"
+               srcset="assets/TWINE_logo_web.png 640w, assets/TWINE_logo.png 1254w"
+               sizes="(min-width: 900px) 230px, 200px"
+               width="640" height="532"
+               alt="Logo TWINE">
+          <p class="slogan" lang="en">Time is yours</p>
+          <h1 id="hero-title">Kde chcete být osobně?</h1>
+          <p class="lead">TWINE je kabina, která vytvoří vašeho fyzického dvojníka, aby vás zastoupil tam, kde být nemůžete.</p>
+          <p class="story">Premiéra vašeho produktu a zápas vašeho dítěte začínají ve stejný okamžik. Vy si vyberete, kam půjdete.</p>
+          <a class="btn btn-primary" href="#rezervace">Požádat o soukromou ukázku</a>
+        </div>
+
+        <figure class="spot" aria-label="Spot Time is yours">
+          <div class="player" data-player>
+            <video
+              id="spot-video"
+              preload="none"
+              playsinline
+              poster="assets/TWINE_poster.jpg">
+              <source src="assets/TWINE_Time_is_yours_FullHD.mp4" type="video/mp4">
+            </video>
+
+            <button class="play-overlay" type="button" data-play-overlay aria-label="Přehrát spot Time is yours">
+              <span class="play-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="controls" data-controls hidden>
+              <button type="button" class="ctrl" data-toggle aria-label="Pozastavit">
+                <span class="ico ico-pause" aria-hidden="true"></span>
+              </button>
+              <label class="visually-hidden" for="spot-progress">Pozice ve spotu</label>
+              <input id="spot-progress" class="progress" type="range" min="0" max="100" step="0.1" value="0" data-progress>
+              <span class="time" data-time aria-hidden="true">0:00</span>
+              <button type="button" class="ctrl" data-mute aria-label="Ztlumit zvuk" aria-pressed="false">
+                <span class="ico ico-sound" aria-hidden="true"></span>
+              </button>
+              <button type="button" class="ctrl" data-fullscreen aria-label="Celá obrazovka">
+                <span class="ico ico-full" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Náhrada, když spot nelze přehrát (chybí soubor nebo nepodporovaný formát) -->
+          <div class="spot-fallback" data-fallback hidden>
+            <img src="assets/TWINE_poster.jpg" width="1280" height="720"
+                 alt="Rozdělený záběr v 18:42: Danielův dvojník uvádí premiéru produktu, Daniel je na fotbalovém zápase svého dítěte.">
+            <div class="fallback-pair">
+              <img src="assets/TWINE_premiera.jpg" width="680" height="432" loading="lazy"
+                   alt="Danielův dvojník na premiéře produktu u rozsvícené lampy.">
+              <img src="assets/TWINE_fotbal.jpg" width="680" height="432" loading="lazy"
+                   alt="Daniel se raduje na okraji fotbalového hřiště.">
+            </div>
+            <p class="fallback-note">Spot se teď nedá přehrát, příběh shrnují záběry výše.</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Produkt -->
+    <section id="produkt" class="section" aria-labelledby="produkt-title">
+      <div class="wrap product-grid">
+        <figure class="product-photo">
+          <img src="assets/TWINE_kabina.jpg" width="645" height="720" loading="lazy"
+               alt="Kabina TWINE: vysoká kovová kabina s prosklenou přední stěnou, uvnitř silueta postavy ve fialovém a růžovém světle.">
+        </figure>
+
+        <div class="product-text">
+          <p class="eyebrow">Produkt</p>
+          <h2 id="produkt-title">Dvojník, který zná to, co vy</h2>
+          <p>Dvojník má vaši podobu, hlas, dovednosti a znalosti k okamžiku skenu. Zastoupí vás na jeden úkol, nejdéle na 24 hodin.</p>
+
+          <ol class="steps">
+            <li>
+              <h3><span class="step-num" aria-hidden="true">1</span> Sken</h3>
+              <p>Kabina zaznamená vaši podobu, hlas, dovednosti a znalosti.</p>
+            </li>
+            <li>
+              <h3><span class="step-num" aria-hidden="true">2</span> Zastoupení</h3>
+              <p>Dvojník za vás vyřídí jeden úkol, až 24 hodin.</p>
+            </li>
+            <li>
+              <h3><span class="step-num" aria-hidden="true">3</span> Návrat</h3>
+              <p>Po návratu převezmete výsledek a všechny získané informace.</p>
+            </li>
+            <li>
+              <h3><span class="step-num" aria-hidden="true">4</span> Ukončení</h3>
+              <p>Tělo z biologického materiálu je po deaktivaci plně kompostovatelné.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rezervace -->
+    <section id="rezervace" class="section section-form" aria-labelledby="rezervace-title" tabindex="-1">
+      <div class="wrap narrow">
+        <p class="eyebrow">Soukromá ukázka v Praze</p>
+        <h2 id="rezervace-title">Požádat o soukromou ukázku</h2>
+        <p>Ozveme se vám a společně domluvíme termín. Přesné místo sdělíme po domluvě.</p>
+
+        <!--
+          ZAPOJENÍ FORMULÁŘE: do data-endpoint vložte URL služby, která přijímá POST
+          (např. Formspree, Basin, Netlify Forms, vlastní API). Dokud je prázdné,
+          formulář běží v demo režimu a nic neodesílá ani neukládá. Viz README.md.
+        -->
+        <form id="rezervace-form" class="form" method="post" data-endpoint="" novalidate>
+          <p class="demo-banner" data-demo-banner hidden>
+            <strong>Ukázkový režim.</strong> Formulář zatím nic neodesílá ani neukládá.
+          </p>
+
+          <div class="field">
+            <label for="f-name">Jméno a příjmení <span class="req">(povinné)</span></label>
+            <input id="f-name" name="jmeno" type="text" autocomplete="name" required maxlength="120"
+                   aria-describedby="f-name-err">
+            <p class="error" id="f-name-err" data-error-for="f-name" hidden>Vyplňte prosím jméno.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-email">E-mail <span class="req">(povinné)</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="160"
+                   aria-describedby="f-email-err">
+            <p class="error" id="f-email-err" data-error-for="f-email" hidden>Zadejte prosím platný e-mail.</p>
+          </div>
+
+          <div class="field">
+            <label for="f-phone">Telefon <span class="opt">(nepovinné)</span></label>
+            <input id="f-phone" name="telefon" type="tel" autocomplete="tel" maxlength="30" inputmode="tel">
+          </div>
+
+          <div class="field">
+            <label for="f-note">Krátká poznámka <span class="opt">(nepovinné)</span></label>
+            <textarea id="f-note" name="poznamka" rows="3" maxlength="500"
+                      aria-describedby="f-note-hint"></textarea>
+            <p class="hint" id="f-note-hint">Například kdy se vám hodí, abychom se ozvali. Nejvýše 500 znaků.</p>
+          </div>
+
+          <!-- Past na roboty: lidé pole nevidí a nevyplní ho. -->
+          <div class="hp" aria-hidden="true">
+            <label for="f-web">Nevyplňujte</label>
+            <input id="f-web" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="privacy">Údaje použijeme jen k domluvě ukázky.</p>
+
+          <button class="btn btn-primary btn-block" type="submit" data-submit disabled>Požádat o soukromou ukázku</button>
+
+          <div class="status" data-status role="status" aria-live="polite" tabindex="-1" hidden></div>
+          <noscript><p class="status status-info">Formulář vyžaduje zapnutý JavaScript.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <p class="eyebrow">Otázky</p>
+        <h2 id="faq-title">Časté otázky</h2>
+
+        <details>
+          <summary>Co dvojník umí?</summary>
+          <p>Má vaši podobu, hlas, dovednosti a znalosti k okamžiku skenu. Co se naučíte až po skenu, už nezná.</p>
+        </details>
+        <details>
+          <summary>Jak dlouho vás zastupuje?</summary>
+          <p>Na jeden úkol nejvýše 24 hodin. Po návratu od něj převezmete výsledek a získané informace.</p>
+        </details>
+        <details>
+          <summary>Jak probíhá domluva ukázky?</summary>
+          <p>Vyplníte jméno a e-mail. Ozveme se vám, společně domluvíme termín a sdělíme přesné místo v Praze. Všechny podrobnosti probereme osobně.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <img src="assets/TWINE_symbol.png" alt="" width="342" height="218" class="footer-symbol">
+      <p>TWINE je fiktivní koncept vytvořený pro semestrální práci.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
