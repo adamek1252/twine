@@ -5,6 +5,7 @@ Fiktivní koncept pro semestrální práci z marketingu. Statický web bez frame
 ## Soubory
 
 ```
+TWINE_prompt_web_revidovany.txt   původní zadání (prompt), podle kterého web vznikl
 index.html      obsah a struktura
 styles.css      vzhled (tmavý grafit, fialové a růžové akcenty)
 script.js       přehrávač spotu a formulář žádosti

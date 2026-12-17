@@ -1,0 +1,18 @@
+Vytvoř minimalistický jednostránkový web TWINE v češtině. Jde o fiktivní produkt pro semestrální práci z marketingu. Vytvoř rovnou funkční náhled a soubory webu. Publikaci nech na nás.
+
+Cíl webu
+Získat žádost o soukromou ukázku v Praze. Zájemce vyplní kontakt, tým TWINE se mu ozve a dohodne termín. Hlavní tlačítko všude pojmenuj „Požádat o soukromou ukázku“ a odkaž jím na formulář. Nepoužívej kalendář s termíny, nákupní košík ani ceník. Ceny nikde neuváděj, ani v metadatech nebo zdrojovém kódu. Cenu sdělujeme výhradně při osobním jednání. Přesné místo sdělíme po domluvě. Nevymýšlej adresu, otevírací dobu, kontakty, zákazníky ani reference.
+
+Obsah a vzhled
+- Úvod: schválené logo TWINE, slogan „Time is yours“, otázka „Kde chcete být osobně?“ a jedna krátká věta vysvětlující kabinu na fyzické dvojníky. Příběh je jednoduchý: premiéra produktu a zápas vašeho dítěte začínají ve stejný okamžik. Primární tlačítko musí být vidět i bez spuštění spotu.
+- Produkt: ukaž dodanou fotografii kabiny. Vysvětli postup Sken → Zastoupení → Návrat → Ukončení. Dvojník má vaši podobu, hlas, dovednosti a znalosti k okamžiku skenu. Na jeden úkol vás zastoupí až na 24 hodin. Po návratu převezmete výsledek a získané informace. Tělo je z biologického materiálu a po deaktivaci plně kompostovatelné.
+- Rezervace: povinné jméno a e-mail, volitelný telefon a krátká poznámka. Napiš „Ozveme se vám a společně domluvíme termín.“ Potvrzení zobraz až po skutečném přijetí žádosti. Dokud není určená služba nebo příjemce, udrž náhled v explicitním demo režimu bez ukládání či odesílání kontaktů. Připrav snadno zapojitelný formulář a stručně popiš, co je třeba nastavit a ověřit před spuštěním.
+- FAQ může mít tři krátké rozbalovací odpovědi: co dvojník umí, jak dlouho zastupuje a jak probíhá domluva ukázky. V patičce uveď „TWINE je fiktivní koncept vytvořený pro semestrální práci.“
+- Tmavý grafit, čitelná bílá typografie, střídmé fialové a růžové akcenty podle loga a dost volného místa. Klidný tón, vykání. Použij funkční kotvy, výrazný fokus a dobře čitelné popisky. Na mobilu zachovej jednoduchou strukturu a viditelné tlačítko. Bez dekorativních animací a nadbytečných sekcí.
+
+Přílohy a provedení
+- TWINE_logo.png je schválené logo. TWINE_symbol.png je jeho monogram pro drobné použití. Logo nepřekresluj.
+- TWINE_kabina.jpg a TWINE_kabina_interier.jpg jsou produktové vizuály. Vyber jeden hlavní podle kompozice. Obrázky premiéry a fotbalu slouží jako volitelné záběry k příběhu a jako náhrada, když spot v náhledu nelze přehrát. TWINE_poster.jpg je náhled před spuštěním videa.
+- TWINE_Time_is_yours_FullHD.mp4 je finální spot. Přehrávač má ruční spuštění, vlastní ovládání a preload="none". Pokud MP4 v chatu nepůjde přiložit nebo přehrát, připrav relativní cestu assets/TWINE_Time_is_yours_FullHD.mp4 a použij dodaný poster bez rozbitého přehrávače. Před nasazením původní MP4 vložíme do assets/.
+- Dodej index.html se sémantickým HTML, CSS a případným drobným skriptem bez frameworku. Média nech jako samostatné soubory v assets/. Použij lang="cs", jeden H1, věcný title a meta description a alternativní popisky. Nepřidávej strukturovaná data, která by školní koncept vydávala za existující provozovnu.
+- Na závěr stručně uveď, které podklady jsi použil a co ještě chybí k reálnému příjmu rezervací. Ověř mobilní a desktopový náhled a funkční přechod z hlavního tlačítka na formulář.
