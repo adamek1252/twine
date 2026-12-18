@@ -44,7 +44,7 @@ body {
 img, video { display: block; max-width: 100%; height: auto; }
 
 h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; font-weight: 600; letter-spacing: -0.01em; }
-h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); }
+h1 { font-size: clamp(2rem, 4.4vw, 3rem); text-wrap: balance; }
 h2 { font-size: clamp(1.6rem, 3.4vw, 2.3rem); }
 h3 { font-size: 1.125rem; }
 p  { margin: 0 0 1em; }
@@ -306,6 +306,7 @@ summary::after {
 details[open] summary::after { content: "–"; }
 summary:hover { color: var(--pink-soft); }
 details p { color: var(--muted); margin: 0 0 20px; }
+.faq-link { font-weight: 600; }
 
 /* Patička */
 .site-footer { border-top: 1px solid var(--line); padding: 36px 0 44px; }

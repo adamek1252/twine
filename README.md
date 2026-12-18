@@ -25,7 +25,7 @@ Spot se načítá až po kliknutí (`preload="none"`). Skript při otevření st
 
 ## Formulář: demo režim a zapojení
 
-Ve výchozím stavu je formulář v **demo režimu**: zobrazuje upozornění „Ukázkový režim“,
+Ve výchozím stavu je formulář v **demo režimu**: zobrazuje upozornění „Formulář slouží pouze k demonstračním účelům. Zadané údaje se neukládají ani neodesílají.“,
 ověří vyplnění polí, ale **nic neodesílá ani neukládá**. Potvrzení „Děkujeme, vaši žádost jsme přijali“
 se zobrazí jen tehdy, když služba žádost skutečně přijme (odpověď HTTP 2xx).
 
@@ -51,7 +51,7 @@ se zobrazí jen tehdy, když služba žádost skutečně přijme (odpověď HTTP
 - **CORS:** služba musí povolit odeslání z vaší domény (u Formspree a podobných to platí automaticky).
 - **Ochrana proti spamu:** past `_gotcha` je základ; podle služby zapněte i reCAPTCHA nebo filtr.
 - **Osobní údaje (GDPR):** doplňte, kdo údaje zpracovává, k jakému účelu a jak dlouho je uchováte,
-  ideálně odkazem pod tlačítkem. Ověřte, že věta „Údaje použijeme jen k domluvě ukázky.“ odpovídá skutečnosti.
+  ideálně odkazem pod tlačítkem. Upravte text nad formulářem a odpověď v FAQ o osobních údajích, které teď popisují demo verzi.
 - **HTTPS:** web i služba musí běžet přes HTTPS.
 - **Bez JavaScriptu** zůstane tlačítko neaktivní a stránka na to upozorní, takže žádná data
   neodejdou nechtěně.

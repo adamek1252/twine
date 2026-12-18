@@ -142,7 +142,7 @@
   var submitLabel = submitBtn.textContent;
 
   submitBtn.disabled = false;
-  if (isDemo) banner.hidden = false;
+  if (!isDemo) banner.hidden = true; // upozornění na demo jen bez napojené služby
 
   var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -197,8 +197,8 @@
     if (isDemo) {
       // Demo režim: žádná data se nikam neposílají ani neukládají.
       showStatus("info", [
-        "Ukázkový režim: žádost nebyla odeslána ani uložena.",
-        "Po zapojení služby pro příjem žádostí se zde zobrazí potvrzení."
+        "Formulář je vyplněný správně. Zadané údaje se ale neuložily ani neodeslaly.",
+        "Jde o demonstrační verzi: žádost nikdo neobdrží a nikdo se vám neozve."
       ]);
       return;
     }
